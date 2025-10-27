@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rangkuman Lengkap RAM dan Generasi DDR</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.8;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9fb;
+      color: #222;
+    }
+    header {
+      background-color: #0056b3;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    article {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    h1, h2, h3 {
+      color: #003366;
+    }
+    ul {
+      margin-left: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      background-color: #f0f0f5;
+      color: #555;
+    }
+    @media (max-width: 600px) {
+      article {
+        margin: 20px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tugas 3 Rangkuman: Random Access Memory (RAM)</h1>
+  </header>
+  <article>
+    <h2>Pengertian</h2>
+    <p>Random Access Memory (RAM) adalah jenis memori utama yang digunakan komputer untuk menyimpan data dan instruksi sementara selama sistem berjalan. Disebut <em>random access</em> karena CPU dapat mengakses lokasi data di RAM secara langsung tanpa harus membaca urutan tertentu. RAM bersifat <em>volatile</em>, artinya seluruh data di dalamnya akan hilang ketika komputer dimatikan. Fungsi utama RAM adalah mempercepat proses kerja komputer dengan menyediakan ruang kerja sementara bagi prosesor untuk membaca dan menulis data dengan cepat.</p>
+
+    <h2>Fungsi RAM dalam Sistem Komputer</h2>
+    <p>RAM berfungsi sebagai tempat penyimpanan sementara untuk data dan instruksi program yang sedang digunakan oleh CPU. Dengan adanya RAM, komputer dapat memproses data lebih cepat karena CPU tidak perlu menunggu transfer data dari penyimpanan permanen yang kecepatannya jauh lebih lambat. Selain itu, RAM juga membantu sistem operasi mengatur multitasking, yaitu kemampuan menjalankan beberapa program secara bersamaan tanpa mengalami penurunan performa. Semakin besar kapasitas RAM, semakin lancar komputer menjalankan banyak aplikasi sekaligus.</p>
+
+    <h2>Jenis-jenis RAM</h2>
+    <ul>
+      <li><strong>SRAM (Static RAM):</strong> Menyimpan data menggunakan transistor yang membentuk flip-flop, tidak memerlukan penyegaran berkala. Digunakan untuk <em>cache</em> CPU, cepat namun mahal.</li>
+      <li><strong>DRAM (Dynamic RAM):</strong> Menyimpan data dalam kapasitor dan memerlukan penyegaran berkala. Lebih murah dan memiliki kapasitas besar dibanding SRAM.</li>
+      <li><strong>SDRAM (Synchronous DRAM):</strong> Disinkronkan dengan kecepatan clock CPU, membuatnya lebih cepat dan efisien.</li>
+      <li><strong>DDR SDRAM (Double Data Rate):</strong> Dapat mentransfer data dua kali dalam satu siklus clock. Memiliki beberapa generasi: DDR, DDR2, DDR3, DDR4, dan DDR5.</li>
+    </ul>
+
+    <h2>Penjelasan Generasi DDR</h2>
+    <h3>DDR2</h3>
+    <p>DDR2 merupakan pengembangan dari DDR dengan kecepatan lebih tinggi dan konsumsi daya lebih rendah. DDR2 memiliki frekuensi mulai dari 400 hingga 1066 MHz dan menggunakan tegangan sekitar 1.8V. Bandwidth yang lebih besar membuatnya lebih efisien untuk tugas multitasking.</p>
+
+    <h3>DDR3</h3>
+    <p>DDR3 hadir dengan peningkatan kecepatan hingga 2133 MHz dan konsumsi daya yang lebih hemat, yaitu sekitar 1.5V. DDR3 banyak digunakan pada komputer dan laptop selama lebih dari satu dekade karena keseimbangan antara performa dan efisiensinya.</p>
+
+    <h3>DDR4</h3>
+    <p>DDR4 membawa kecepatan lebih tinggi, mulai dari 2133 hingga lebih dari 3200 MHz, dengan konsumsi daya lebih rendah (1.2V). DDR4 juga memiliki fitur koreksi kesalahan internal dan efisiensi bandwidth yang lebih baik, membuatnya ideal untuk sistem modern dan server.</p>
+
+    <h3>DDR5</h3>
+    <p>DDR5 adalah generasi terbaru RAM dengan peningkatan signifikan dalam kecepatan (hingga 8400 MHz atau lebih) dan efisiensi daya (sekitar 1.1V). DDR5 memiliki kapasitas chip yang lebih besar, mendukung multitasking ekstrem, dan digunakan pada komputer generasi terbaru, termasuk sistem AI dan gaming.</p>
+
+    <h2>Cara Kerja RAM</h2>
+    <p>Saat komputer dijalankan, data dari penyimpanan utama seperti SSD atau hard disk dimuat ke dalam RAM agar CPU dapat mengaksesnya dengan cepat. CPU mengambil dan menulis data dari RAM sesuai kebutuhan program yang sedang berjalan. Setelah aplikasi ditutup atau sistem dimatikan, semua data di RAM akan hilang.</p>
+
+    <h2>Perbedaan RAM dan Penyimpanan</h2>
+    <p>RAM digunakan untuk menyimpan data sementara selama komputer beroperasi, sedangkan penyimpanan seperti SSD dan HDD digunakan untuk menyimpan data permanen. RAM jauh lebih cepat namun kapasitasnya lebih kecil dan datanya hilang saat komputer dimatikan.</p>
+
+    <h2>Faktor yang Mempengaruhi Kinerja RAM</h2>
+    <ul>
+      <li><strong>Kapasitas:</strong> Semakin besar kapasitas RAM, semakin banyak aplikasi yang dapat dijalankan.</li>
+      <li><strong>Kecepatan (Frekuensi):</strong> Diukur dalam MHz, semakin tinggi kecepatannya maka semakin cepat pula data diproses.</li>
+      <li><strong>Jenis RAM:</strong> Setiap generasi DDR menawarkan peningkatan performa dan efisiensi yang berbeda.</li>
+      <li><strong>Konfigurasi Channel:</strong> Dual-channel atau quad-channel meningkatkan kecepatan transfer data.</li>
+      <li><strong>Timing/Latency:</strong> Semakin rendah latency, semakin cepat RAM merespon perintah CPU.</li>
+    </ul>
+
+    <h2>Kesimpulan</h2>
+    <p>Random Access Memory (RAM) adalah komponen penting yang berfungsi sebagai ruang kerja sementara bagi CPU. Kinerja komputer sangat dipengaruhi oleh kapasitas, kecepatan, dan jenis RAM. Semakin tinggi spesifikasinya, semakin cepat sistem merespon perintah. Dengan perkembangan teknologi DDR, komputer modern kini dapat bekerja lebih efisien dan cepat dalam berbagai aplikasi.</p>
+
+  </article>
+  <footer>
+    &copy; 2025 - Dzakwan Ageng Rahmatullah
+  </footer>
+</body>
+</html>
